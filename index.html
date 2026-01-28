@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Nahopa</title>
+
+    <!-- Fonte Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(
+                180deg,
+                #ffffff 0%,
+                #f2f2f2 50%,
+                #e6e6e6 100%
+            );
+            color: #111;
+        }
+
+        /* Barra superior */
+        .top-bar {
+            width: 100%;
+            background: #d10000;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .bio {
+            max-width: 600px;
+            font-size: 1.05rem;
+            font-weight: 300;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 50px;
+        }
+
+        .links {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #000;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 2px;
+            background: #000;
+            transition: width 0.3s ease;
+        }
+
+        .links a:hover::after {
+            width: 100%;
+        }
+
+        footer {
+            margin-top: 100px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        Este site encontra-se em desenvolvimento
+    </div>
+
+    <main>
+        <h1>Fernando Nahopa</h1>
+
+        <p class="bio">
+            Arquiteto Phygital, Designer e Desenvolvedor Criativo.
+            Trabalho na interseção entre arte, tecnologia, cultura digital
+            e inovação, explorando narrativas visuais, sistemas e experiências.
+        </p>
+
+        <nav class="links">
+            <a href="https://instagram.com/fernandonahopa.eza" target="_blank">Instagram</a>
+            <a href="https://linkedin.com/in/fernandonahopa" target="_blank">LinkedIn</a>
+            <a href="https://github.com/fernandonahopa" target="_blank">GitHub</a>
+            <a href="mailto:fernandonahopa@proton.me">Email</a>
+        </nav>
+
+        <footer>
+            © 2026 — Fernando Nahopa
+        </footer>
+    </main>
+
+</body>
+</html>
+
+
+</body>
+</html>
